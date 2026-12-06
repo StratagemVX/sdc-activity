@@ -6,6 +6,8 @@
 
 ---
 
+[View the results plot](#14-user-guide--plots) · [Run locally](#20-installation-development--execution) · [Try the walkthrough](#23-evaluator-walkthrough--5-minute-demo-script)
+
 ## Table of Contents
 
 1. [Executive Summary](#1-executive-summary)
@@ -154,6 +156,8 @@ Random Forest: MAE=18525.82, RMSE=28659.57, R2=0.892916
 ---
 
 ## 14. User Guide & Plots
+
+Run the comparison in section 13 and inspect the scatter plot below. Each point pairs an observed test-set sale price with the forest’s prediction. Compare the spread with the test-set error metrics before interpreting model performance.
 
 ![Actual vs Predicted House Prices (Random Forest)](docs/screenshots/actual-vs-predicted-rf.png)
 *Scatter plot generated from live execution of the 7-feature `RandomForestRegressor(random_state=42)` on the 20% test split of `dataset/train.csv`.*
